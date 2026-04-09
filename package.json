@@ -1,0 +1,24 @@
+{
+  "name": "proxy-caching",
+  "version": "1.0.0",
+  "description": "A CLI tool for a caching proxy server",
+  "main": "src/server.js",
+  "bin": {
+    "caching-proxy": "./bin/caching-proxy.js"
+  },
+  "scripts": {
+    "start": "node ./bin/caching-proxy.js",
+    "dev": "nodemon ./bin/caching-proxy.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "commander": "^14.0.3",
+    "express": "^5.2.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}

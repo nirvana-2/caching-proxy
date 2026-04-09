@@ -1,0 +1,5 @@
+# Dependencies - Only exclude this
+node_modules/
+
+# Optional: macOS junk
+.DS_Store
